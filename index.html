@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KalenderApp.se – svensk kalender med veckonummer, röda dagar och skollov</title>
+<meta name="description" content="KalenderApp.se visar aktuellt ISO-veckonummer, Sveriges röda dagar, klämdagar, skollov per region och arbetsdagar – med .ics-export och utskriftskalender.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://kalenderapp.se/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23005baa'/%3E%3Crect x='6' y='8' width='20' height='18' rx='2' fill='%23fecc00'/%3E%3Crect x='6' y='8' width='20' height='5' fill='%23004b8d'/%3E%3Crect x='10' y='5' width='2' height='5' rx='1' fill='%23fecc00'/%3E%3Crect x='20' y='5' width='2' height='5' rx='1' fill='%23fecc00'/%3E%3Crect x='9' y='16' width='4' height='3' fill='%23005baa'/%3E%3Crect x='14' y='16' width='4' height='3' fill='%23dc2626'/%3E%3Crect x='19' y='16' width='4' height='3' fill='%23005baa'/%3E%3Crect x='9' y='21' width='4' height='3' fill='%23005baa'/%3E%3Crect x='14' y='21' width='4' height='3' fill='%23005baa'/%3E%3C/svg%3E">
+<style>
+:root{--blue:#005baa;--blue-dark:#00407a;--blue-soft:#f1f7fc;--blue-line:#c3dcf0;--yellow:#fecc00;--red:#c62828;--ink:#17202a;--muted:#4b5563;--line:#e5e7eb;--bg:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:var(--blue-dark)}
+header.top{border-bottom:3px solid var(--yellow)}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+.brand{display:flex;align-items:center;gap:10px;padding:16px 0;font-weight:700;font-size:1.15rem;text-decoration:none;color:var(--ink)}
+.hero{background:var(--blue-soft);border-bottom:1px solid var(--blue-line);padding:44px 0 36px}
+.hero h1{margin:0 0 12px;font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2}
+.hero p{margin:0 0 22px;font-size:1.1rem;color:var(--muted);max-width:660px}
+.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:8px}
+.btn:hover{background:var(--blue-dark)}
+main{padding:32px 0}
+h2{font-size:1.35rem;margin:32px 0 10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:20px 0}
+.card{border:1px solid var(--blue-line);border-top:4px solid var(--yellow);border-radius:10px;padding:16px 18px;background:#fff}
+.card h3{margin:0 0 6px;font-size:1.05rem;color:var(--blue-dark)}
+.card p{margin:0}
+ol li,ul li{margin:6px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.97rem}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--blue-soft);color:var(--blue-dark)}
+.tablewrap{overflow-x:auto}
+.links{background:var(--blue-soft);border:1px solid var(--blue-line);border-radius:10px;padding:14px 18px;margin-top:28px}
+.links ul{margin:6px 0 0;padding-left:20px}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:.92rem;margin-top:20px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="https://kalenderapp.se/"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#005baa"/><rect x="6" y="8" width="20" height="18" rx="2" fill="#fecc00"/><rect x="6" y="8" width="20" height="5" fill="#004b8d"/><rect x="10" y="5" width="2" height="5" rx="1" fill="#fecc00"/><rect x="20" y="5" width="2" height="5" rx="1" fill="#fecc00"/><rect x="9" y="16" width="4" height="3" fill="#005baa"/><rect x="14" y="16" width="4" height="3" fill="#dc2626"/><rect x="19" y="16" width="4" height="3" fill="#005baa"/><rect x="9" y="21" width="4" height="3" fill="#005baa"/><rect x="14" y="21" width="4" height="3" fill="#005baa"/></svg>KalenderApp.se</a></div></header>
+<section class="hero"><div class="wrap">
+<h1>Svensk kalender med veckonummer, röda dagar, klämdagar och skollov</h1>
+<p>Se vilken vecka det är, när nästa röda dag infaller och hur du får ut mest av semestern – allt samlat på ett ställe.</p>
+<a class="btn" href="https://kalenderapp.se/">Öppna kalendern på KalenderApp.se</a>
+</div></section>
+<main><div class="wrap">
+<h2>Om KalenderApp.se</h2>
+<p><a href="https://kalenderapp.se/">KalenderApp.se</a> är en svensk kalender för alla som snabbt vill veta vilken vecka det är, när de röda dagarna infaller eller hur skolloven ligger i olika delar av landet. Redan på startsidan ser du dagens datum, aktuell vecka, vilken dag på året det är och hur många dagar det är kvar till nästa röda dag.</p>
+<p>Årskalendern visar alla tolv månader med ISO-veckonummer vid varje vecka. Röda dagar är markerade, och du kan välja att visa skollov för Västsverige, Syd och Öst, Stockholm eller Norrland direkt i kalendern. Trycker du på ett datum får du detaljer som veckonummer, dag på året, helgdagar, märkesdagar, sommar- eller vintertid och eventuella skollov. Kalendern finns för åren 2025 till 2030.</p>
+
+<div class="cards">
+<div class="card"><h3>Veckonummer</h3><p>Aktuellt veckonummer enligt ISO 8601 i svensk tid, plus en räknare som omvandlar datum till vecka och vecka till datum.</p></div>
+<div class="card"><h3>Röda dagar och klämdagar</h3><p>Alla 13 svenska helgdagar med datum och veckonummer, och förslag på hur några semesterdagar kan ge långa sammanhängande ledigheter.</p></div>
+<div class="card"><h3>Skollov per region</h3><p>Sportlov vecka 7–10, påsklov, sommarlov, höstlov vecka 44 och jullov, med sökning på kommun.</p></div>
+<div class="card"><h3>Arbetsdagar</h3><p>Antal arbetsdagar och arbetstimmar per månad och kvartal, anpassat efter arbetstid och kollektivavtal.</p></div>
+</div>
+
+<h2>Vilken vecka är det?</h2>
+<p>Veckonummer används flitigt i Sverige – i skolans lovveckor, i semesterplaneringen, i leveranstider och i projektplaner på jobbet. På sidan <a href="https://kalenderapp.se/veckonummer">Vilken vecka är det?</a> ser du aktuellt veckonummer och vilka datum veckan omfattar. Där finns också en räknare där du kan gå från datum till veckonummer eller tvärtom, och en lista över årets samtliga veckor med start- och slutdatum från måndag till söndag. Beräkningen följer ISO 8601 i svensk tidszon (Europe/Stockholm). År 2026 har 53 veckor, och vecka 53 löper från måndag 28 december 2026 till söndag 3 januari 2027.</p>
+
+<h2>Röda dagar i Sverige</h2>
+<p>Sverige har 13 allmänna helgdagar, de så kallade röda dagarna. På sidan med <a href="https://kalenderapp.se/2026/helgdagar">helgdagar 2026</a> listas de med datum, veckonummer och om de infaller på en vardag eller en helg. Där finns också aftnar och märkesdagar som midsommarafton, julafton, nyårsafton, Lucia och första advent, samt datumen för omställning till sommartid och vintertid.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Röd dag</th><th>2026</th><th>2027</th></tr></thead>
+<tbody>
+<tr><td>Nyårsdagen</td><td>torsdag 1 januari</td><td>fredag 1 januari</td></tr>
+<tr><td>Trettondedag jul</td><td>tisdag 6 januari</td><td>onsdag 6 januari</td></tr>
+<tr><td>Långfredagen</td><td>fredag 3 april</td><td>fredag 26 mars</td></tr>
+<tr><td>Påskdagen</td><td>söndag 5 april</td><td>söndag 28 mars</td></tr>
+<tr><td>Annandag påsk</td><td>måndag 6 april</td><td>måndag 29 mars</td></tr>
+<tr><td>Första maj</td><td>fredag 1 maj</td><td>lördag 1 maj</td></tr>
+<tr><td>Kristi himmelsfärdsdag</td><td>torsdag 14 maj</td><td>torsdag 6 maj</td></tr>
+<tr><td>Pingstdagen</td><td>söndag 24 maj</td><td>söndag 16 maj</td></tr>
+<tr><td>Sveriges nationaldag</td><td>lördag 6 juni</td><td>söndag 6 juni</td></tr>
+<tr><td>Midsommardagen</td><td>lördag 20 juni</td><td>lördag 26 juni</td></tr>
+<tr><td>Alla helgons dag</td><td>lördag 31 oktober</td><td>lördag 6 november</td></tr>
+<tr><td>Juldagen</td><td>fredag 25 december</td><td>lördag 25 december</td></tr>
+<tr><td>Annandag jul</td><td>lördag 26 december</td><td>söndag 26 december</td></tr>
+</tbody></table></div>
+<p>Vill du planera nästa år finns motsvarande översikt för <a href="https://kalenderapp.se/2027/helgdagar">helgdagar 2027</a>.</p>
+
+<h2>Klämdagar – få mer ledigt av semestern</h2>
+<p>En klämdag är en arbetsdag som hamnar mellan en röd dag och en helg. Tar du ledigt den dagen kan en kort helg bli en lång ledighet. Sidan om <a href="https://kalenderapp.se/2026/klamdagar">klämdagar 2026</a> visar vilka dagar du behöver ansöka om ledigt och hur många dagar ledigt det ger. Den mest kända är fredagen efter Kristi himmelsfärdsdag: med en enda semesterdag får du fyra dagar ledigt i rad, från torsdag 14 maj till söndag 17 maj 2026. Över jul och nyår kan tre semesterdagar i mellandagarna ge elva dagar ledigt, från julafton 24 december till söndag 3 januari 2027, om julafton och nyårsafton är lediga på din arbetsplats.</p>
+
+<h2>Skollov per region</h2>
+<p>Sportlovet infaller olika veckor beroende på var i Sverige man bor: vecka 7 i Västsverige, vecka 8 i Skåne, Uppsala och östra Sverige, vecka 9 i Stockholm och Mellansverige och vecka 10 i Norrland. Höstlovet, eller läslovet, ligger däremot i vecka 44 i hela landet. På sidan <a href="https://kalenderapp.se/2026/skollov">skollov 2026</a> kan du söka på din kommun och ladda ner loven som .ics-fil. Exakta datum för skolstart, skolavslutning och påsklov bestäms av varje kommun, så översikten visar de etablerade regionala mönstren.</p>
+
+<h2>Arbetsdagar och arbetstimmar</h2>
+<p>För 2026 räknar <a href="https://kalenderapp.se/2026/arbetsdagar">arbetsdagar 2026</a> med 251 arbetsdagar måndag till fredag, vilket motsvarar 2 008 timmar vid åtta timmars arbetsdag. Du kan välja 8, 7,5, 7 eller 6 timmar per dag, räkna midsommar-, jul- och nyårsafton som lediga och dra av halvdagar som trettondagsafton, skärtorsdagen, valborg och allhelgonaafton. Det finns också en funktion som räknar arbetsdagar mellan två valfria datum, till exempel för projektplanering eller fakturering.</p>
+
+<h2>Exportera och skriv ut</h2>
+<p>Helgdagar, skollov och klämdagar kan laddas ner som .ics-filer och läggas in i kalendern på mobilen eller datorn. Vill du ha en kalender på väggen kan du designa en egen på sidan <a href="https://kalenderapp.se/skriv-ut-kalender">Skriv ut kalender</a>, med förhandsvisning, veckonummer och svenska helgdagar, och sedan skriva ut den eller spara den som PDF. Tjänsten är gratis och kräver inget konto.</p>
+
+<div class="links"><strong>Mer på KalenderApp.se</strong>
+<ul>
+<li><a href="https://kalenderapp.se/">Kalender 2026 med veckonummer</a></li>
+<li><a href="https://kalenderapp.se/veckonummer">Vilken vecka är det? Veckonummer</a></li>
+<li><a href="https://kalenderapp.se/2026/helgdagar">Helgdagar 2026 (röda dagar)</a></li>
+<li><a href="https://kalenderapp.se/2026/klamdagar">Klämdagar 2026</a></li>
+<li><a href="https://kalenderapp.se/2026/skollov">Skollov 2026</a></li>
+<li><a href="https://kalenderapp.se/2026/arbetsdagar">Arbetsdagar 2026</a></li>
+<li><a href="https://kalenderapp.se/2027/kalender">Kalender 2027</a></li>
+<li><a href="https://kalenderapp.se/faq">Vanliga frågor</a></li>
+</ul></div>
+<p style="margin-top:24px"><a class="btn" href="https://kalenderapp.se/">Gå till KalenderApp.se</a></p>
+</div></main>
+<footer><div class="wrap"><a href="https://kalenderapp.se/">KalenderApp.se</a> – svensk kalender med ISO-veckonummer, röda dagar, klämdagar, skollov per region och arbetsdagar.</div></footer>
+</body>
+</html>
